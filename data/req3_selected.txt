@@ -1,0 +1,4 @@
+total_locations,7114
+storage_area_sqft,2051.0995875
+tiers,4
+mezzanine_capex,6131244.608124999

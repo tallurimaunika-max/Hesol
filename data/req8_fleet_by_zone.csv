@@ -1,0 +1,4 @@
+zone,boxes_per_cutoff,volume_cbm,weight_kg,vehicle_type,vehicles_needed
+<=15km,216.38338580185416,1.9474504722166872,32.45750787027812,Electric 3-wheeler cargo loader,2
+16-30km,216.38338580185416,1.9474504722166872,32.45750787027812,Mini-LCV (Tata Ace class),1
+31-50km,108.19169290092708,0.9737252361083436,16.22875393513906,LCV pickup (Bolero Pickup class),1

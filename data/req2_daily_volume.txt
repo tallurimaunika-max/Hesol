@@ -1,0 +1,5 @@
+avg_daily_wh_y0,609.1734104046241
+avg_daily_wh_y2,852.6196965317916
+peak_ratio,2.53786520159033
+max_daily_wh_y0,1546
+max_daily_wh_y2,2163.8338580185414

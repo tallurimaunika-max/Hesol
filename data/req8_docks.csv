@@ -1,0 +1,8 @@
+,0
+concurrent_vehicles,4
+fleet_with_spare,5
+outbound_docks,4
+inbound_docks,2
+total_docks,6
+dock_area_sqft,1800
+inbound_trucks_per_week,1

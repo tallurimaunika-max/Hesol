@@ -1,0 +1,4 @@
+option,tiers,utilization,area_sqft,capex_inr
+A. Ground-level static shelving (1 tier),1,0.42,8204.39835,4182700.0
+"B. 2-level mezzanine, static shelving (4 tiers)",4,0.42,2051.0995875,6131244.608124999
+C. High-bay narrow-aisle racking + order pickers (4 tiers),4,0.5,1722.9236535,16015300.0
